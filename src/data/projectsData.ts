@@ -358,7 +358,7 @@ export const projectsData: Project[] = [
       'Streamlit Web Application Deployment',
       'Micro-Mobility Fleet Demand Modeling'
     ],
-    githubUrl: 'https://github.com/Muhilarasan-T/bike-sharing-demand',
+    githubUrl: 'https://github.com/Muhilarasan-T/Bike-sharing-demand',
     liveDemoUrl: null
   }
 ];
