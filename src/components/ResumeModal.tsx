@@ -220,6 +220,21 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                   <li>Quantified macroeconomic structural shifts: parabolic UPI adoption, debit vs credit card divergence, and CTS cheque phase-out.</li>
                 </ul>
               </div>
+
+              {/* Project 7 */}
+              <div>
+                <div className="font-bold text-slate-900">
+                  VELO — Bike-Sharing Rental Demand Forecasting & Fleet Optimization
+                </div>
+                <div className="text-[11px] text-slate-500 italic">
+                  Python | Scikit-learn | Random Forest | Streamlit | Pandas | NumPy | Joblib
+                </div>
+                <ul className="list-disc list-inside text-xs text-slate-700 mt-1 space-y-0.5">
+                  <li>Engineered an end-to-end regression model on 17,379 hourly observations to forecast micro-mobility demand from weather volatility.</li>
+                  <li>Implemented strict chronological train-test partitioning and eliminated target leakage by removing casual/registered component sums.</li>
+                  <li>Achieved an R² score of 0.887 on an unseen holdout test split and deployed an interactive Streamlit inference web app.</li>
+                </ul>
+              </div>
             </div>
           </div>
 

@@ -314,5 +314,51 @@ export const projectsData: Project[] = [
     ],
     githubUrl: 'https://github.com/Muhilarasan-T/PAYFLOW',
     liveDemoUrl: null
+  },
+  {
+    id: 'velo-bike-sharing',
+    name: 'VELO',
+    title: 'Bike-Sharing Rental Demand Forecasting & Fleet Optimization',
+    tagline: 'End-to-end regression pipeline predicting hourly micro-mobility rental demand with leakage-free chronological validation and a live Streamlit interface.',
+    category: 'Machine Learning',
+    featured: true,
+    date: '2026',
+    technologies: [
+      'Python',
+      'Scikit-learn',
+      'Random Forest',
+      'Streamlit',
+      'Pandas',
+      'NumPy',
+      'Joblib',
+      'Matplotlib'
+    ],
+    metrics: [
+      { label: 'Observations', value: '17,379', detail: 'Hourly weather & rental records' },
+      { label: 'Hold-out R² Score', value: '0.887', detail: 'Strict out-of-time test split' },
+      { label: 'Test RMSE', value: '73.99', detail: 'Root Mean Squared Error (cnt)' },
+      { label: 'Target Leakage', value: 'Zero Leakage', detail: 'Excluded casual & registered counts' }
+    ],
+    problem:
+      'Urban bike-sharing operators struggle with chronic fleet imbalances—empty docks during commuter morning surges and overflow congestion in business districts during evening return peaks. Estimating rental volume from weather volatility (temperature, humidity, windspeed) and seasonal calendar events without incurring temporal or target data leakage is essential for optimal truck rebalancing and pricing strategy.',
+    solution:
+      'Engineered an end-to-end regression machine learning system on 17,379 hourly observations across 2 years. Applied a strict chronological 80/20 train-test split (testing on Aug–Dec 2012) and eliminated target leakage by excluding intermediate component sums (casual and registered riders). Imputed and encoded 15 temporal, calendar, and atmospheric features inside an encapsulated scikit-learn ColumnTransformer. Trained an optimized Random Forest Regressor yielding an R² score of 0.887 and RMSE of 73.99 on unseen test data, and deployed a real-time Streamlit prediction application.',
+    keyHighlights: [
+      'Audited and cleaned 17,379 hourly records handling whitespace strings, missing tokens, and type coercions.',
+      'Strict chronological partitioning (13,903 train / 3,476 hold-out test) ensuring zero temporal data leakage.',
+      'Eliminated target leakage by removing casual/registered sums, using strictly pre-ride atmospheric & calendar indicators.',
+      'Achieved R² = 0.887 and RMSE = 73.99 bikes/hr on the unseen 5-month holdout test set using Random Forest ensembles.',
+      'Shipped an interactive Streamlit inference web app allowing operators to simulate weather conditions and forecast hourly demand.'
+    ],
+    engineeringFocus: [
+      'Time-Series Chronological Splitting',
+      'Target & Preprocessing Leakage Prevention',
+      'Ensemble Regression (Random Forest)',
+      'Encapsulated Scikit-learn Pipelines',
+      'Streamlit Web Application Deployment',
+      'Micro-Mobility Fleet Demand Modeling'
+    ],
+    githubUrl: 'https://github.com/Muhilarasan-T',
+    liveDemoUrl: null
   }
 ];
