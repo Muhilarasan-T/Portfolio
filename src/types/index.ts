@@ -37,6 +37,13 @@ export interface EducationItem {
   description: string;
 }
 
+export interface InternshipProject {
+  title: string;
+  technologies: string[];
+  metrics?: { label: string; value: string };
+  highlights: string[];
+}
+
 export interface ExperienceItem {
   role: string;
   company: string;
@@ -44,6 +51,7 @@ export interface ExperienceItem {
   period: string;
   type: string;
   responsibilities: string[];
+  projects?: InternshipProject[];
 }
 
 export interface CertificationItem {

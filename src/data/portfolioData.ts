@@ -42,6 +42,37 @@ export const aboutData = {
 
 export const experienceData: ExperienceItem[] = [
   {
+    role: 'Data Science Intern',
+    company: 'AI Varient',
+    location: 'Bengaluru, Karnataka',
+    period: '6 Months',
+    type: 'Internship',
+    responsibilities: [
+      'Developed end-to-end data science and machine learning workflows including exploratory data analysis, feature engineering, and model evaluation.',
+      'Constructed predictive regression and NLP classification models deployed as interactive web prototypes using Streamlit.'
+    ],
+    projects: [
+      {
+        title: 'Bike Rental Demand Prediction',
+        technologies: ['Python', 'Pandas', 'Scikit-learn', 'XGBoost', 'Streamlit'],
+        metrics: { label: 'Hold-out R²', value: '0.9014' },
+        highlights: [
+          'Performed data preprocessing, EDA, and feature engineering on hourly bike rental data.',
+          'Compared regression models and optimized XGBoost, achieving an R² score of 0.9014.'
+        ]
+      },
+      {
+        title: 'Amazon Product Review Sentiment Analysis',
+        technologies: ['Python', 'NLP', 'TF-IDF', 'Scikit-learn', 'Linear SVM', 'Streamlit'],
+        metrics: { label: 'Test Accuracy', value: '78.82%' },
+        highlights: [
+          'Processed 1,440 customer reviews and implemented NLP-based sentiment classification using TF-IDF.',
+          'Selected Linear SVM, achieving 78.82% accuracy and 76.62% weighted F1-score.'
+        ]
+      }
+    ]
+  },
+  {
     role: 'Data Analytics Intern',
     company: 'Techvolt Software Pvt. Ltd.',
     location: 'Coimbatore, Tamil Nadu',

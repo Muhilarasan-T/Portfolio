@@ -112,6 +112,58 @@ export const ExperienceEducation: React.FC = () => {
                         </li>
                       ))}
                     </ul>
+
+                    {/* Internship Projects if applicable */}
+                    {exp.projects && exp.projects.length > 0 && (
+                      <div className="mt-5 pt-4 border-t border-slate-800/80 space-y-3">
+                        <div className="text-[11px] font-mono uppercase tracking-wider text-blue-400 font-semibold flex items-center gap-1.5">
+                          <Briefcase className="w-3.5 h-3.5 text-blue-400" />
+                          <span>Internship Projects & Deliverables</span>
+                        </div>
+
+                        <div className="space-y-3">
+                          {exp.projects.map((proj, pIdx) => (
+                            <div
+                              key={pIdx}
+                              className="p-4 rounded-xl bg-slate-950/60 border border-slate-800/80 hover:border-blue-900/40 transition-colors"
+                            >
+                              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 mb-2">
+                                <h5 className="text-sm font-bold text-white flex items-center gap-2">
+                                  <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+                                  {proj.title}
+                                </h5>
+                                {proj.metrics && (
+                                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-mono bg-emerald-950/60 border border-emerald-800/40 text-emerald-400 shrink-0">
+                                    <span>{proj.metrics.label}:</span>
+                                    <strong className="text-emerald-300 font-bold">{proj.metrics.value}</strong>
+                                  </span>
+                                )}
+                              </div>
+
+                              <ul className="space-y-1.5 mb-3">
+                                {proj.highlights.map((h, hIdx) => (
+                                  <li key={hIdx} className="flex items-start gap-2 text-xs text-slate-300">
+                                    <span className="text-blue-400 mt-0.5 leading-none">•</span>
+                                    <span className="leading-relaxed">{h}</span>
+                                  </li>
+                                ))}
+                              </ul>
+
+                              <div className="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800/60">
+                                {proj.technologies.map((tech, tIdx) => (
+                                  <span
+                                    key={tIdx}
+                                    className="px-2 py-0.5 rounded text-[10px] font-mono bg-blue-950/40 border border-blue-900/40 text-blue-300"
+                                  >
+                                    {tech}
+                                  </span>
+                                ))}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                   </div>
                 ))}
               </div>

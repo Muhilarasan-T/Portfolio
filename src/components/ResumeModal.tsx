@@ -117,9 +117,9 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               <div><strong className="text-slate-900">Languages:</strong> Python, SQL, C++, C</div>
               <div><strong className="text-slate-900">Data Analytics:</strong> Pandas, NumPy, Data Preprocessing, Exploratory Data Analysis, Data Cleaning, Statistical Analysis</div>
               <div><strong className="text-slate-900">Visualization:</strong> Power BI, Tableau, Matplotlib</div>
-              <div><strong className="text-slate-900">Machine Learning:</strong> Scikit-learn, Regression, Classification, Clustering, Feature Engineering, Model Evaluation</div>
-              <div><strong className="text-slate-900">Models:</strong> XGBoost, Random Forest, HistGradientBoosting, KMeans</div>
-              <div><strong className="text-slate-900">Deployment & MLOps:</strong> FastAPI, REST APIs, Docker, ML Pipelines, Model Deployment, Model Versioning, Basic CI/CD</div>
+              <div><strong className="text-slate-900">Machine Learning:</strong> Scikit-learn, Regression, Classification, Clustering, Feature Engineering, Model Evaluation, NLP (TF-IDF)</div>
+              <div><strong className="text-slate-900">Models:</strong> XGBoost, Random Forest, Linear SVM, HistGradientBoosting, KMeans</div>
+              <div><strong className="text-slate-900">Deployment & MLOps:</strong> Streamlit, FastAPI, REST APIs, Docker, ML Pipelines, Model Deployment, Model Versioning, Basic CI/CD</div>
               <div><strong className="text-slate-900">Database & Tools:</strong> MySQL, Git, GitHub, Jupyter Notebook</div>
             </div>
           </div>
@@ -243,14 +243,60 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             <h3 className="text-xs font-bold text-slate-950 uppercase tracking-wider pb-1 border-b border-slate-300">
               Experience
             </h3>
-            <div className="mt-2">
-              <div className="font-bold text-slate-900">
-                Data Analytics Intern — Techvolt Software Pvt. Ltd., Coimbatore
+            <div className="mt-3 space-y-4">
+              {/* Experience 1: AI Varient */}
+              <div>
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between">
+                  <div className="font-bold text-slate-900 text-xs sm:text-sm">
+                    Data Science Intern — AI Varient, Bengaluru
+                  </div>
+                  <span className="text-[11px] font-mono text-slate-500">Duration: 6 Months</span>
+                </div>
+
+                <div className="mt-2 space-y-2.5 pl-3 border-l-2 border-blue-500/40">
+                  {/* Internship Project 1 */}
+                  <div>
+                    <div className="font-semibold text-slate-900 text-xs">
+                      Bike Rental Demand Prediction
+                    </div>
+                    <div className="text-[11px] text-slate-500 italic">
+                      Python | Pandas | Scikit-learn | XGBoost | Streamlit
+                    </div>
+                    <ul className="list-disc list-inside text-xs text-slate-700 mt-0.5 space-y-0.5">
+                      <li>Performed data preprocessing, EDA, and feature engineering on hourly bike rental data.</li>
+                      <li>Compared regression models and optimized XGBoost, achieving an R² score of 0.9014.</li>
+                    </ul>
+                  </div>
+
+                  {/* Internship Project 2 */}
+                  <div>
+                    <div className="font-semibold text-slate-900 text-xs">
+                      Amazon Product Review Sentiment Analysis
+                    </div>
+                    <div className="text-[11px] text-slate-500 italic">
+                      Python | NLP | TF-IDF | Scikit-learn | Linear SVM | Streamlit
+                    </div>
+                    <ul className="list-disc list-inside text-xs text-slate-700 mt-0.5 space-y-0.5">
+                      <li>Processed 1,440 customer reviews and implemented NLP-based sentiment classification using TF-IDF.</li>
+                      <li>Selected Linear SVM, achieving 78.82% accuracy and 76.62% weighted F1-score.</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
-              <ul className="list-disc list-inside text-xs text-slate-700 mt-1 space-y-0.5">
-                <li>Performed data preprocessing, analysis, and visualization using Power BI.</li>
-                <li>Created dashboards and reports to communicate data-driven insights and support decision-making.</li>
-              </ul>
+
+              {/* Experience 2: Techvolt */}
+              <div>
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between">
+                  <div className="font-bold text-slate-900 text-xs sm:text-sm">
+                    Data Analytics Intern — Techvolt Software Pvt. Ltd., Coimbatore
+                  </div>
+                  <span className="text-[11px] font-mono text-slate-500">Internship</span>
+                </div>
+                <ul className="list-disc list-inside text-xs text-slate-700 mt-1 space-y-0.5">
+                  <li>Performed data preprocessing, analysis, and visualization using Power BI.</li>
+                  <li>Created dashboards and reports to communicate data-driven insights and support decision-making.</li>
+                </ul>
+              </div>
             </div>
           </div>
 

@@ -36,6 +36,8 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Scikit-learn', highlight: true, tag: 'Core ML Toolkit' },
       { name: 'XGBoost', highlight: true, tag: 'Gradient Boosting' },
       { name: 'Random Forest', highlight: false, tag: 'Ensemble Learning' },
+      { name: 'Linear SVM', highlight: false, tag: 'Text Classification' },
+      { name: 'NLP & TF-IDF', highlight: true, tag: 'Text Vectorization' },
       { name: 'HistGradientBoosting', highlight: false, tag: 'Fast Gradient Trees' },
       { name: 'K-Means Clustering', highlight: false, tag: 'Unsupervised Grouping' },
       { name: 'Model Evaluation', highlight: true, tag: 'PR-AUC, ROC, F1, R²' },
@@ -61,6 +63,7 @@ export const skillCategories: SkillCategory[] = [
     description: 'Packaging trained models into resilient, containerized REST API inference services.',
     skills: [
       { name: 'FastAPI', highlight: true, tag: 'Asynchronous REST APIs' },
+      { name: 'Streamlit', highlight: true, tag: 'Interactive Web Apps' },
       { name: 'REST APIs', highlight: true, tag: 'Endpoint Design' },
       { name: 'Docker', highlight: true, tag: 'Containerization' },
       { name: 'ML Pipelines', highlight: true, tag: 'Reproducible Workflows' },
